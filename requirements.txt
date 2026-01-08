@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+yt-dlp
+opencv-python-headless
+mediapipe
+google-generativeai
+python-dotenv
+ffmpeg-python
+pydantic
